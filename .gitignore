@@ -1,0 +1,13 @@
+# Dependințe Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fișiere de sistem/IDE
+.DS_Store
+.vscode/
+thumbs.db
+
+# Opțional: Dacă ai build-uri locale de Unity pe care nu le vrei pe web
+/[NumeleFolderuluiDeBuild]/

@@ -1,11 +1,22 @@
 {
   "headers": [
     {
-      "source": "/Unity/(.*).br",
+      "source": "/(.*)\\.js\\.br",
       "headers": [
-        { "key": "Content-Encoding", "value": "br" },
-        { "key": "Content-Type", "value": "application/octet-stream" }
+        { "key": "Content-Type", "value": "application/javascript" },
+        { "key": "Content-Encoding", "value": "br" }
       ]
+    },
+    {
+      "source": "/(.*)\\.wasm\\.br",
+      "headers": [
+        { "key": "Content-Type", "value": "application/wasm" },
+        { "key": "Content-Encoding", "value": "br" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.data\\.br",
+      "headers": [{ "key": "Content-Encoding", "value": "br" }]
     }
   ]
 }
